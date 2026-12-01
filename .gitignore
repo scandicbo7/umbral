@@ -1,0 +1,17 @@
+﻿# build output
+src/*/obj/
+src/*/bin/
+*.obj
+*.pdb
+*.ilk
+*.map
+
+# crash dumps and symbol caches are not part of the project
+*.dmp
+reports/sym/
+
+# editor / OS
+.vs/
+*.user
+Thumbs.db
+desktop.ini
